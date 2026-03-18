@@ -1,1 +1,2 @@
-A simple Python task manager project to practice Git workflows.
+## Delete Task Feature
+This branch handles the delete task functionality.
